@@ -1,0 +1,370 @@
+*,*::before,*::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+:root{
+    --color-background: #F7F7F7;
+    --color-badge: #2E7AF1;
+    --color-primary: #CC312D;
+    --color-white:#FFFFFF;
+    --color-border:#EBEBEB;
+    --color-text-primary:#130505;
+    --color-text-secondary:#c3bbbb;
+}
+
+body{
+ font-family: Vazirmatn;
+    box-sizing: border-box;
+
+   
+}
+html{  
+    
+    font-size: 62.5%;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+@media screen and (min-width: 768px) {
+  .container {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+}
+
+.account__sidebar {
+  background-color: var(--color-background);
+  border-radius: 2rem;
+  padding: 2.4rem 1.9rem;
+  margin-bottom: 2rem;
+  width: 100%;
+  height: fit-content;
+}
+
+@media screen and (min-width: 768px) {
+  .account__sidebar {
+    flex: 0 0 30%;
+    max-width: 342px;
+    margin: 0;
+  }
+}
+
+
+.user__profile{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.horizontal-line{
+    width: 100%;
+    height: 1px;
+    background-color: var(--color-border);
+   margin-top: 1.5rem;
+}
+.user__info{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+
+    
+}
+.name-number{
+    display: flex;
+    flex-direction: column;
+    margin-right: 1rem;
+}
+.name{
+    font-size: 1.6rem;
+    font-weight: bold;
+}
+.number{
+    font-size: 1.4rem;
+    color: var(--color-text-secondary);
+}
+
+
+.profile__list div{
+    display: flex;
+    flex-direction: row;
+    padding: 1rem;
+    margin-top: 5rem;
+   
+   
+   
+}
+.profile__list p{
+     margin-right: 1rem;
+     font-size: 1.4rem;
+     font-weight: bold;
+     color: var(--color-text-primary);
+}
+.profile__list svg{
+  color: var(--color-text-primary);
+  width: 2.4rem;
+  height: 2.4rem;
+}
+.profile__list div:last-child{
+    margin-top: 7rem;
+}
+
+.profile__list div:hover {
+  background-color: var(--color-text-primary);
+  border-radius: 4.4rem;
+}
+.profile__list div:hover p,
+.profile__list div:hover img{
+    filter: brightness(0) invert(1);
+  fill: var(--color-white); 
+  color: var(--color-white);
+  
+}
+
+/* order__sidebar */
+
+
+
+
+.MyOrder {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.9rem;
+  margin: 2rem;
+}
+
+.MyOrder > div {
+  flex-shrink: 0;
+}
+
+.MyOrder p {
+  flex-grow: 1;
+  text-align: center;
+  margin: 0;
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: var(--color-text-primary);
+}
+
+
+@media screen and (min-width:768px){
+    .MyOrder{
+       display: none;
+    }
+}
+.details {
+  display: flex;
+  flex-direction: row;
+  gap: 1.6rem;
+  padding: 1rem;
+  margin: 1rem;
+  direction: rtl;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.details > div {
+  flex: 0 0 auto;
+  scroll-snap-align: start;
+  width: 23rem;
+}
+
+@media screen and (min-width: 768px) {
+  .details {
+    overflow-x: hidden;
+    flex-wrap: nowrap;
+  }
+
+  .details > div {
+    flex: 1 1 22%;
+    width: auto;
+    min-width: 200px;
+  }
+}
+
+
+
+
+
+.details div{
+    width: 23rem;
+ 
+}
+.processing{
+    display: flex;
+    flex-direction: row;
+    padding: 2.4rem;
+   border: 1px solid var(--color-text-secondary);
+   border-radius: 1.6rem;
+   margin-inline-start: 1rem;
+   justify-content: center;
+   
+}
+
+.processing__text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-right: 1rem; 
+    
+}
+.text{
+    font-size: 1.3rem;
+}
+.processing_number{
+   font-size: 2rem; 
+}
+
+/* delivered */
+
+ .delivered{
+    display: flex;
+    flex-direction: row;
+    padding: 2.4rem;
+   border: 1px solid var(--color-text-secondary);
+   border-radius: 1.6rem;
+   margin-inline-start: 1rem;
+   
+}
+.delivered_number{
+   font-size: 2rem; 
+}
+.delivered__text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-right: 1rem; 
+}
+/* returns */
+ .returns{
+    display: flex;
+    flex-direction: row;
+    padding: 2.4rem;
+   border: 1px solid var(--color-text-secondary);
+   border-radius: 1.6rem;
+     margin-inline-start: 1rem;
+}
+.returns_number{
+   font-size: 2rem; 
+}
+.returns__text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-right: 1rem; 
+}
+
+/* canceled */
+
+.canceled{
+    display: flex;
+    flex-direction: row;
+    padding: 2.4rem;
+   border: 1px solid var(--color-text-secondary);
+   border-radius: 1.6rem;
+    margin-inline-start: 1rem;
+}
+.canceled_number{
+   font-size: 2rem; 
+}
+.canceled__text{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-right: 1rem; 
+}
+
+
+  
+
+.first__processing {
+  border: 1px solid var(--color-text-secondary);
+  border-radius: 1.6rem;
+  padding: 2rem;
+  margin: 1rem auto;
+  width: 100%;
+  
+  box-sizing: border-box;
+}
+
+
+.information__processing {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.icons__processing img {
+  max-width: 200px;
+  width: 100%;
+  height: auto;
+}
+.date__processing{
+    font-size: 1.6rem;
+}
+.code__processing{
+    font-size: 1.6rem;
+}
+.codedate__processing{
+    font-size: 1.6rem;
+    margin: 1rem 0;
+    
+}
+.code__processing{
+    margin-left: 1rem;
+}
+.price{
+     display: flex;
+    justify-content: flex-end;
+    gap: 0.5rem;
+    align-items: center;
+}
+.price__number{
+    font-size: 2.4rem;
+    font-weight: bold;
+   
+    
+}
+.price__unite{
+    font-size: 1.4rem;
+}
+
+.details__processing{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--color-background);
+    border-radius: 1.6rem;
+    margin: 1rem 0;
+    padding: 2rem;
+    gap: 0.7rem;
+    
+}
+.detail__processing{
+    color: var(--color-primary);
+    display: flex;
+    flex-direction: row;
+    font-size: 1.4rem;
+    
+}
+
+
+
+
+
